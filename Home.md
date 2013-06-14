@@ -9,7 +9,7 @@ Copyright (c) 2012-2013 Advanced Institute for Computational Science, RIKEN.
 All rights reserved.
 
 ## LICENSE
-BSD License (2-clause)
+BSD (2-clause) License 
 
 ## RELEASE
 
