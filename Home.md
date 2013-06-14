@@ -1,5 +1,5 @@
 ## PMlib - Performance Monitor library
-This library records execution performance of a user code and reports the summary. The PMlib is able to use for both serial and parallel environments including hybrid(OpenMP & MPI) code.
+This library records arithmetic performance of a user code during its execution and reports the summary. The PMlib is able to use for both serial and parallel environments including hybrid(OpenMP & MPI) code.
 
 ## COPYRIGHT
 Copyright (c) 2010-2011 VCAD System Research Program, RIKEN.
