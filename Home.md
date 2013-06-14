@@ -2,7 +2,11 @@
 This library records execution performance of a user code and reports the summary. The PMlib is able to use for both serial and parallel environments including hybrid(OpenMP & MPI) code.
 
 ## COPYRIGHT
+Copyright (c) 2010-2011 VCAD System Research Program, RIKEN.
+All rights reserved.
 
+* Copyright (c) 2012-2013 Advanced Institute for Computational Science, RIKEN.
+All rights reserved.
 
 ## LICENSE
 
