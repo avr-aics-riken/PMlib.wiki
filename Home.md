@@ -13,6 +13,7 @@ BSD (2-clause) License
 
 ## CONTRIBUTORS
 Kenji    Ono
+
 Soichiro Suzuki
 
 ## RELEASE
