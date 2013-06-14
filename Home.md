@@ -18,19 +18,19 @@ Soichiro Suzuki
 
 ## RELEASE
 
-* Version 1.9     2013-06-14
+* Version 1.9     _2013-06-14_
  * autotools version
 
-* Version 1.8     2013-06-13
+* Version 1.8     _2013-06-13_
  * Change install policy
 
-* Version 1.7     2013-05-08
+* Version 1.7     _2013-05-08_
  * Split make_setting file
 
-* Version 1.6     2013-04-13
+* Version 1.6     _2013-04-13_
  * Change make procedure
  * add LICENSE
 
-* Version 1.5     2012-12-05
+* Version 1.5     _2012-12-05_
  * Change make procedure
  * Bug fix for in case of m_time_av is 0.0
