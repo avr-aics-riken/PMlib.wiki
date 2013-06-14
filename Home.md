@@ -5,11 +5,11 @@ This library records execution performance of a user code and reports the summar
 Copyright (c) 2010-2011 VCAD System Research Program, RIKEN.
 All rights reserved.
 
-* Copyright (c) 2012-2013 Advanced Institute for Computational Science, RIKEN.
+Copyright (c) 2012-2013 Advanced Institute for Computational Science, RIKEN.
 All rights reserved.
 
 ## LICENSE
-
+BSD License (2-clause)
 
 ## RELEASE
 
