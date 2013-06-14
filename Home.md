@@ -1,10 +1,13 @@
-
 ## PMlib - Performance Monitor library
+This library records execution performance of a user code and reports the summary. The PMlib is able to use for both serial and parallel environments including hybrid(OpenMP & MPI) code.
 
-## Description
-This library 
+## COPYRIGHT
 
-## Release
+
+## LICENSE
+
+
+## RELEASE
 
 * Version 1.9     2013-06-14
  * autotools version
