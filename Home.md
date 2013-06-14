@@ -11,6 +11,10 @@ All rights reserved.
 ## LICENSE
 BSD (2-clause) License 
 
+## CONTRIBUTORS
+Kenji    Ono
+Soichiro Suzuki
+
 ## RELEASE
 
 * Version 1.9     2013-06-14
