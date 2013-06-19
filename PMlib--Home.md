@@ -1,4 +1,4 @@
-## PMlib - Performance Monitor library
+## Performance Monitor library
 This library records arithmetic performance of a user code during its execution and reports the summary. The PMlib is able to use for both serial and parallel environments including hybrid(OpenMP & MPI) code.
 
 ## COPYRIGHT
