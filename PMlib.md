@@ -1,0 +1,43 @@
+Outline of Performance Monitor library
+----------
+This library records arithmetic performance of a user code during its execution and reports the summary. The PMlib is able to use for both serial and parallel environments including hybrid(OpenMP & MPI) code.
+
+Contributors
+------------
+- Kenji    Ono
+- Soichiro Suzuki
+
+Copyright
+---------
+- Copyright (c) 2010-2011 VCAD System Research Program, RIKEN.
+All rights reserved.
+
+- Copyright (c) 2012-2013 Advanced Institute for Computational Science, RIKEN.
+All rights reserved.
+
+
+License
+-------
+BSD (2-clause) License  http://en.wikipedia.org/wiki/BSD_licenses
+
+
+
+RELEASE
+-------
+
+- Version 1.9     `2013-06-14`
+ - autotools version
+
+* Version 1.8     `2013-06-13`
+ * Change install policy
+
+* Version 1.7     `2013-05-08`
+ * Split make_setting file
+
+* Version 1.6     `2013-04-13`
+ * Change make procedure
+ * add LICENSE
+
+* Version 1.5     `2012-12-05`
+ * Change make procedure
+ * Bug fix for in case of m_time_av is 0.0
