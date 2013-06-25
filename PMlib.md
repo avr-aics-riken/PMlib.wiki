@@ -27,6 +27,8 @@ Prerequisite
 
 Release
 -------
+- Version 1.9.1 `2013-06-25`
+ - Modify configure.ac so that user is able to install on K/FX10 using cross compiler.
 
 - Version 1.9     `2013-06-14`
  - autotools version
