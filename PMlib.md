@@ -23,7 +23,7 @@ BSD (2-clause) License  http://en.wikipedia.org/wiki/BSD_licenses
 
 Prerequisite
 ------------
-
+* MPI library
 
 Release
 -------
