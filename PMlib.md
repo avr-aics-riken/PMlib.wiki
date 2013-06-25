@@ -21,8 +21,11 @@ License
 BSD (2-clause) License  http://en.wikipedia.org/wiki/BSD_licenses
 
 
+Prerequisite
+------------
 
-RELEASE
+
+Release
 -------
 
 - Version 1.9     `2013-06-14`
