@@ -27,6 +27,9 @@ Prerequisite
 
 Release
 -------
+- Version 1.9.2  `2013-06-26`
+ - Modify configure options of MPI.
+
 - Version 1.9.1 `2013-06-25`
  - Modify configure.ac so that user is able to install on K/FX10 using cross compiler.
 
