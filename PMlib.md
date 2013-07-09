@@ -21,12 +21,22 @@ License
 BSD (2-clause) License  http://en.wikipedia.org/wiki/BSD_licenses
 
 
-Prerequisite
-------------
+Software Requirement
+--------------------
 * MPI library
 
 Release
 -------
+- Version 1.9.5 `2013-07-09`
+ - change implementation of make depend
+ - use depend.inc file in Makefile_hand
+ - update style of ChangeLog and NEWS
+ - remove tp-uname
+ - change policy; pm-config --cflags/--libs give only PMlib's option
+
+- Version 1.9.4 `2013-07-04`
+ - Add printVersion for 3 digit
+
 - Version 1.9.3  `2013-06-27`
  - Modify pm-config.in
 
