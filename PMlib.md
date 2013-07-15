@@ -1,6 +1,5 @@
-Outline of Performance Monitor library
-----------
-This library records arithmetic performance of a user code during its execution and reports the summary. The PMlib is able to use for both serial and parallel environments including hybrid(OpenMP & MPI) code.
+
+This Performance Monitor library records arithmetic performance of a user code during its execution and reports the summary. The PMlib is able to use for both serial and parallel environments including hybrid(OpenMP & MPI) code.
 
 Contributors
 ------------
@@ -27,6 +26,9 @@ Software Requirement
 
 Release
 -------
+- Version 1.9.6 `2013-07-15`
+ - Update Makefile.am
+
 - Version 1.9.5 `2013-07-09`
  - change implementation of make depend
  - use depend.inc file in Makefile_hand
