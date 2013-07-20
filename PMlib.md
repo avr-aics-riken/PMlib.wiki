@@ -1,4 +1,3 @@
-
 This Performance Monitor library records arithmetic performance of a user code during its execution and reports the summary. The PMlib is able to use for both serial and parallel environments including hybrid(OpenMP & MPI) code.
 
 Contributors
@@ -26,6 +25,9 @@ Software Requirement
 
 Release
 -------
+-Version 1.9.7  2013-07-20
+ - Introduce Version.h and getVersionInfo()
+
 - Version 1.9.6 `2013-07-15`
  - Update Makefile.am
 
