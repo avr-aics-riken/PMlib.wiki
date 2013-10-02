@@ -25,6 +25,9 @@ Software Requirement
 
 Release
 -------
+- Version 1.9.8  `2013-10-02`
+ - include mpi.h before stdio.h to suppress error message #error "SEEK_SET is #defined but must not be for the C++ binding of MPI"
+
 - Version 1.9.7  `2013-07-20`
  - Introduce Version.h and getVersionInfo()
 
