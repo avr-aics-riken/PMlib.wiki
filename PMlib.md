@@ -10,7 +10,7 @@ Copyright
 - Copyright (c) 2010-2011 VCAD System Research Program, RIKEN.
 All rights reserved.
 
-- Copyright (c) 2012-2013 Advanced Institute for Computational Science, RIKEN.
+- Copyright (c) 2012-2014 Advanced Institute for Computational Science, RIKEN.
 All rights reserved.
 
 
@@ -25,6 +25,12 @@ Software Requirement
 
 Release
 -------
+- Version 2.0.1  `2014-03-04`
+ - change output format for pm-config --version
+
+- Version 2.0.0  `2014-02-11`
+ - add CC compiler wrapper script for NERSC Hopper
+
 - Version 1.9.9  `2013-11-02`
  - cleanup configure.ac
 
