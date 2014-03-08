@@ -25,6 +25,9 @@ Software Requirement
 
 Release
 -------
+- Version 2.0.2  `2014-03-08`
+ - introduce mpi_stub.h and generate both serial and mli version
+
 - Version 2.0.1  `2014-03-04`
  - change output format for pm-config --version
 
