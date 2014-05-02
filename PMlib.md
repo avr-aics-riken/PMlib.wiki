@@ -25,6 +25,9 @@ Software Requirement
 
 Release
 -------
+- Version 2.0.3  `2014-03-28`
+ - change print string from 'Flat MPI' to 'FlatMPI'
+
 - Version 2.0.2  `2014-03-08`
  - introduce mpi_stub.h and generate both serial and mpi version
 
