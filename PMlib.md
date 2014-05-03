@@ -4,6 +4,7 @@ Contributors
 ------------
 - Kenji    Ono
 - Soichiro Suzuki
+- Kazunori Mikami
 
 Copyright
 ---------
@@ -25,6 +26,10 @@ Software Requirement
 
 Release
 -------
+
+- Version 2.1.0  `2014-05-03`
+ - PAPI interface was adopted.
+
 - Version 2.0.3  `2014-03-28`
  - change print string from 'Flat MPI' to 'FlatMPI'
 
