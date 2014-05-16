@@ -26,6 +26,8 @@ Software Requirement
 
 Release
 -------
+- Version 2.1.2  `2014-05-16`
+ - Compilation on both login nodes and compute nodes on K/FX10.
 
 - Version 2.1.0  `2014-05-03`
  - PAPI interface was adopted.
