@@ -26,6 +26,9 @@ Software Requirement
 
 Release
 -------
+- Version 2.1.4  `2014-07-29`
+ - add compiler and linker option for K/fx
+
 - Version 2.1.3  `2014-05-22`
  - add example/Makefile_hand for fx10 and intel.
 
