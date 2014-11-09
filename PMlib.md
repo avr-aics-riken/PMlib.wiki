@@ -26,6 +26,9 @@ Software Requirement
 
 Release
 -------
+- Version 3.0.1  `2014-11-09`
+ - Change API to manage the measurement section from integer number to string label.
+
 - Version 2.1.4  `2014-07-29`
  - add compiler and linker option for K/fx
 
