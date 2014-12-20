@@ -26,6 +26,7 @@ Software Requirement
 
 Release
 -------
+- Version 3.0.2  `2014-12-15`
 - Version 3.0.1  `2014-11-09`
 
 - Version 2.1.4  `2014-07-29`
@@ -64,10 +65,10 @@ Release
 
 - Version 1.9     `2013-06-14`
 
-* Version 1.8     `2013-06-13`
+- Version 1.8     `2013-06-13`
 
-* Version 1.7     `2013-05-08`
+- Version 1.7     `2013-05-08`
 
-* Version 1.6     `2013-04-13`
+- Version 1.6     `2013-04-13`
 
-* Version 1.5     `2012-12-05`
+- Version 1.5     `2012-12-05`
