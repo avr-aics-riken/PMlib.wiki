@@ -23,6 +23,7 @@ BSD (2-clause) License  http://en.wikipedia.org/wiki/BSD_licenses
 Software Requirement
 --------------------
 * MPI library
+* PAPI (option)
 
 Release
 -------
